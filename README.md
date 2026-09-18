@@ -33,7 +33,7 @@ This repository is uploaded solely for educational and portfolio demonstration p
 
 ## Project Type
 
-Learning / Portfolio Project
+Portfolio Project
 
 ## Learning Source
 
