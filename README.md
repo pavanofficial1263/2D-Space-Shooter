@@ -41,8 +41,6 @@ This project was created while learning game development through  online was use
 
 ## Copyright
 
-© 2026 M Pavan Raj. All rights reserved for my original contributions and presentation of this project.
-
 No ownership is claimed over any visual or audio  assets used in the project. All third-party assets remain the property of their respective owners.
 
 This repository is provided solely for educational and portfolio purposes and is not intended for commercial use or redistribution of third-party assets.
